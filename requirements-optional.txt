@@ -1,0 +1,2 @@
+# Background removal (large download: pulls in onnxruntime)
+rembg[cpu]>=2.0

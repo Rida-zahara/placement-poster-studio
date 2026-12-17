@@ -1,0 +1,50 @@
+{
+  "name": "poster",
+  "layout": {
+    "photo": {
+      "x": 0.0,
+      "y": 0.0,
+      "size": 5.0,
+      "style": "cutout"
+    },
+    "qr": {
+      "x": 31.0,
+      "y": 88.0,
+      "size": 12.0
+    },
+    "fields": {
+      "name": {
+        "x": 50.0,
+        "y": 52.0,
+        "size": 7.5,
+        "min_size": 3.5,
+        "max_width": 80.0,
+        "color": "#1B1B1B"
+      },
+      "qualification": {
+        "x": 50.0,
+        "y": 62.0,
+        "size": 4.5,
+        "min_size": 2.5,
+        "max_width": 70.0,
+        "color": "#3A3A3A"
+      },
+      "course": {
+        "x": 50.0,
+        "y": 70.0,
+        "size": 5.5,
+        "min_size": 3.0,
+        "max_width": 75.0,
+        "color": "#0E6BA8"
+      },
+      "batch": {
+        "x": 50.0,
+        "y": 78.0,
+        "size": 3.5,
+        "min_size": 2.2,
+        "max_width": 45.0,
+        "color": "#666666"
+      }
+    }
+  }
+}

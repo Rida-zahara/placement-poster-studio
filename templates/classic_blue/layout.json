@@ -1,0 +1,50 @@
+{
+  "name": "Classic Blue",
+  "layout": {
+    "photo": {
+      "x": 50,
+      "y": 30,
+      "size": 22,
+      "style": "circle"
+    },
+    "qr": {
+      "x": 86,
+      "y": 88,
+      "size": 12
+    },
+    "fields": {
+      "name": {
+        "x": 50,
+        "y": 52,
+        "size": 7.5,
+        "min_size": 3.5,
+        "max_width": 80,
+        "color": "#1B1B1B"
+      },
+      "qualification": {
+        "x": 50,
+        "y": 62,
+        "size": 4.5,
+        "min_size": 2.5,
+        "max_width": 70,
+        "color": "#3A3A3A"
+      },
+      "course": {
+        "x": 50,
+        "y": 70,
+        "size": 5.5,
+        "min_size": 3.0,
+        "max_width": 75,
+        "color": "#0E6BA8"
+      },
+      "batch": {
+        "x": 50,
+        "y": 78,
+        "size": 3.5,
+        "min_size": 2.2,
+        "max_width": 45,
+        "color": "#666666"
+      }
+    }
+  }
+}

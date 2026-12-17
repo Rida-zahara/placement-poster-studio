@@ -1,0 +1,75 @@
+{
+  "name": "code magnet",
+  "layout": {
+    "photo": {
+      "x": 50.0,
+      "y": 46.5,
+      "size": 30.0,
+      "style": "circle"
+    },
+    "qr": {
+      "x": 86.0,
+      "y": 85.5,
+      "size": 10.0
+    },
+    "fields": {
+      "name": {
+        "x": 50.0,
+        "y": 66.0,
+        "size": 6.5,
+        "min_size": 3.0,
+        "max_width": 80.0,
+        "color": "#1B1B1B"
+      },
+      "role": {
+        "x": 50.0,
+        "y": 71.5,
+        "size": 3.6,
+        "min_size": 2.2,
+        "max_width": 70.0,
+        "color": "#3A3A3A"
+      },
+      "company": {
+        "x": 50.0,
+        "y": 76.5,
+        "size": 4.8,
+        "min_size": 2.8,
+        "max_width": 80.0,
+        "color": "#0E6BA8"
+      },
+      "qualification": {
+        "x": 50.0,
+        "y": 81.0,
+        "size": 3.0,
+        "min_size": 2.0,
+        "max_width": 70.0,
+        "color": "#3A3A3A"
+      },
+      "course": {
+        "x": 50.0,
+        "y": 84.0,
+        "size": 3.0,
+        "min_size": 2.0,
+        "max_width": 70.0,
+        "color": "#3A3A3A"
+      },
+      "department": {
+        "x": 50.0,
+        "y": 87.5,
+        "size": 3.0,
+        "min_size": 2.0,
+        "max_width": 60.0,
+        "color": "#3A3A3A"
+      },
+      "batch": {
+        "x": 50.0,
+        "y": 90.5,
+        "size": 2.8,
+        "min_size": 2.0,
+        "max_width": 45.0,
+        "color": "#666666"
+      }
+    },
+    "layout_version": 2
+  }
+}

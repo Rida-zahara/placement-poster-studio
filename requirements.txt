@@ -1,0 +1,6 @@
+streamlit>=1.36
+pillow>=10.1
+pandas
+anthropic>=0.40
+qrcode>=7.4
+pymupdf>=1.24
